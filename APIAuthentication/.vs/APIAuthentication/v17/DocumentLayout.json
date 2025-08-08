@@ -1,0 +1,423 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|c:\\users\\sts966\\source\\repos\\apiauthentication\\apiauthentication\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|solutionrelative:apiauthentication\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|c:\\users\\sts966\\source\\repos\\apiauthentication\\apiauthentication\\repository\\studentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|solutionrelative:apiauthentication\\repository\\studentrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|c:\\users\\sts966\\source\\repos\\apiauthentication\\apiauthentication\\repository\\datautilities\\sqlqueryconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|solutionrelative:apiauthentication\\repository\\datautilities\\sqlqueryconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|c:\\users\\sts966\\source\\repos\\apiauthentication\\apiauthentication\\core\\irepository\\istaffrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|solutionrelative:apiauthentication\\core\\irepository\\istaffrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|c:\\users\\sts966\\source\\repos\\apiauthentication\\apiauthentication\\controllers\\staffcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|solutionrelative:apiauthentication\\controllers\\staffcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|c:\\users\\sts966\\source\\repos\\apiauthentication\\apiauthentication\\repository\\tokenrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|solutionrelative:apiauthentication\\repository\\tokenrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|c:\\users\\sts966\\source\\repos\\apiauthentication\\apiauthentication\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|solutionrelative:apiauthentication\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|c:\\users\\sts966\\source\\repos\\apiauthentication\\apiauthentication\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|solutionrelative:apiauthentication\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|c:\\users\\sts966\\source\\repos\\apiauthentication\\apiauthentication\\core\\irepository\\itokenrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|solutionrelative:apiauthentication\\core\\irepository\\itokenrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|c:\\users\\sts966\\source\\repos\\apiauthentication\\apiauthentication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|solutionrelative:apiauthentication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|c:\\users\\sts966\\source\\repos\\apiauthentication\\apiauthentication\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|solutionrelative:apiauthentication\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|c:\\users\\sts966\\source\\repos\\apiauthentication\\apiauthentication\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|solutionrelative:apiauthentication\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|c:\\users\\sts966\\source\\repos\\apiauthentication\\apiauthentication\\repository\\datautilities\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|solutionrelative:apiauthentication\\repository\\datautilities\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|c:\\users\\sts966\\source\\repos\\apiauthentication\\apiauthentication\\models\\student\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|solutionrelative:apiauthentication\\models\\student\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|c:\\users\\sts966\\source\\repos\\apiauthentication\\apiauthentication\\repository\\encryptionrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|solutionrelative:apiauthentication\\repository\\encryptionrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|c:\\users\\sts966\\source\\repos\\apiauthentication\\apiauthentication\\models\\staff\\stafflogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|solutionrelative:apiauthentication\\models\\staff\\stafflogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|c:\\users\\sts966\\source\\repos\\apiauthentication\\apiauthentication\\repository\\staffrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|solutionrelative:apiauthentication\\repository\\staffrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|c:\\users\\sts966\\source\\repos\\apiauthentication\\apiauthentication\\services\\staffservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|solutionrelative:apiauthentication\\services\\staffservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|c:\\users\\sts966\\source\\repos\\apiauthentication\\apiauthentication\\models\\staff\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|solutionrelative:apiauthentication\\models\\staff\\staff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|c:\\users\\sts966\\source\\repos\\apiauthentication\\apiauthentication\\models\\student\\studentupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|solutionrelative:apiauthentication\\models\\student\\studentupdate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|c:\\users\\sts966\\source\\repos\\apiauthentication\\apiauthentication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|solutionrelative:apiauthentication\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|c:\\users\\sts966\\source\\repos\\apiauthentication\\apiauthentication\\core\\iservices\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|solutionrelative:apiauthentication\\core\\iservices\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|c:\\users\\sts966\\source\\repos\\apiauthentication\\apiauthentication\\core\\iservices\\istaffservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|solutionrelative:apiauthentication\\core\\iservices\\istaffservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|c:\\users\\sts966\\source\\repos\\apiauthentication\\apiauthentication\\models\\student\\studentfilterandsort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|solutionrelative:apiauthentication\\models\\student\\studentfilterandsort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|c:\\users\\sts966\\source\\repos\\apiauthentication\\apiauthentication\\apiauthentication.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{8467E6E5-282A-4907-8F78-C1D011345B81}|APIAuthentication\\APIAuthentication.csproj|solutionrelative:apiauthentication\\apiauthentication.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ITokenRepo.cs",
+              "DocumentMoniker": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Core\\IRepository\\ITokenRepo.cs",
+              "RelativeDocumentMoniker": "APIAuthentication\\Core\\IRepository\\ITokenRepo.cs",
+              "ToolTip": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Core\\IRepository\\ITokenRepo.cs",
+              "RelativeToolTip": "APIAuthentication\\Core\\IRepository\\ITokenRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-04T07:34:00.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TokenRepo.cs",
+              "DocumentMoniker": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Repository\\TokenRepo.cs",
+              "RelativeDocumentMoniker": "APIAuthentication\\Repository\\TokenRepo.cs",
+              "ToolTip": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Repository\\TokenRepo.cs",
+              "RelativeToolTip": "APIAuthentication\\Repository\\TokenRepo.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T04:52:50.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "StaffService.cs",
+              "DocumentMoniker": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Services\\StaffService.cs",
+              "RelativeDocumentMoniker": "APIAuthentication\\Services\\StaffService.cs",
+              "ToolTip": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Services\\StaffService.cs",
+              "RelativeToolTip": "APIAuthentication\\Services\\StaffService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T04:08:25.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EncryptionRepo.cs",
+              "DocumentMoniker": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Repository\\EncryptionRepo.cs",
+              "RelativeDocumentMoniker": "APIAuthentication\\Repository\\EncryptionRepo.cs",
+              "ToolTip": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Repository\\EncryptionRepo.cs",
+              "RelativeToolTip": "APIAuthentication\\Repository\\EncryptionRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T05:20:06.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentRepo.cs",
+              "DocumentMoniker": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Repository\\StudentRepo.cs",
+              "RelativeDocumentMoniker": "APIAuthentication\\Repository\\StudentRepo.cs",
+              "ToolTip": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Repository\\StudentRepo.cs",
+              "RelativeToolTip": "APIAuthentication\\Repository\\StudentRepo.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAIwEYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T05:15:02.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Startup.cs",
+              "RelativeDocumentMoniker": "APIAuthentication\\Startup.cs",
+              "ToolTip": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Startup.cs",
+              "RelativeToolTip": "APIAuthentication\\Startup.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAFQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T12:51:37.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "APIAuthentication\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "APIAuthentication\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAuwGMAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T04:52:20.77Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StaffController.cs",
+              "DocumentMoniker": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Controllers\\StaffController.cs",
+              "RelativeDocumentMoniker": "APIAuthentication\\Controllers\\StaffController.cs",
+              "ToolTip": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Controllers\\StaffController.cs",
+              "RelativeToolTip": "APIAuthentication\\Controllers\\StaffController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAwwAgAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T05:41:12.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IStaffRepo.cs",
+              "DocumentMoniker": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Core\\IRepository\\IStaffRepo.cs",
+              "RelativeDocumentMoniker": "APIAuthentication\\Core\\IRepository\\IStaffRepo.cs",
+              "ToolTip": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Core\\IRepository\\IStaffRepo.cs",
+              "RelativeToolTip": "APIAuthentication\\Core\\IRepository\\IStaffRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T08:44:33.258Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "StaffRepo.cs",
+              "DocumentMoniker": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Repository\\StaffRepo.cs",
+              "RelativeDocumentMoniker": "APIAuthentication\\Repository\\StaffRepo.cs",
+              "ToolTip": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Repository\\StaffRepo.cs",
+              "RelativeToolTip": "APIAuthentication\\Repository\\StaffRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T05:44:59.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Models\\Student\\Student.cs",
+              "RelativeDocumentMoniker": "APIAuthentication\\Models\\Student\\Student.cs",
+              "ToolTip": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Models\\Student\\Student.cs",
+              "RelativeToolTip": "APIAuthentication\\Models\\Student\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T07:42:23.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PasswordHasher.cs",
+              "DocumentMoniker": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Repository\\DataUtilities\\PasswordHasher.cs",
+              "RelativeDocumentMoniker": "APIAuthentication\\Repository\\DataUtilities\\PasswordHasher.cs",
+              "ToolTip": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Repository\\DataUtilities\\PasswordHasher.cs",
+              "RelativeToolTip": "APIAuthentication\\Repository\\DataUtilities\\PasswordHasher.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T10:09:14.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Staff.cs",
+              "DocumentMoniker": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Models\\Staff\\Staff.cs",
+              "RelativeDocumentMoniker": "APIAuthentication\\Models\\Staff\\Staff.cs",
+              "ToolTip": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Models\\Staff\\Staff.cs",
+              "RelativeToolTip": "APIAuthentication\\Models\\Staff\\Staff.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T05:20:05.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "StaffLogin.cs",
+              "DocumentMoniker": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Models\\Staff\\StaffLogin.cs",
+              "RelativeDocumentMoniker": "APIAuthentication\\Models\\Staff\\StaffLogin.cs",
+              "ToolTip": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Models\\Staff\\StaffLogin.cs",
+              "RelativeToolTip": "APIAuthentication\\Models\\Staff\\StaffLogin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T05:20:08.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "StudentUpdate.cs",
+              "DocumentMoniker": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Models\\Student\\StudentUpdate.cs",
+              "RelativeDocumentMoniker": "APIAuthentication\\Models\\Student\\StudentUpdate.cs",
+              "ToolTip": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Models\\Student\\StudentUpdate.cs",
+              "RelativeToolTip": "APIAuthentication\\Models\\Student\\StudentUpdate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T11:31:58.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\appsettings.json",
+              "RelativeDocumentMoniker": "APIAuthentication\\appsettings.json",
+              "ToolTip": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\appsettings.json",
+              "RelativeToolTip": "APIAuthentication\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-22T09:58:18.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "APIAuthentication\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Properties\\launchSettings.json",
+              "RelativeToolTip": "APIAuthentication\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-01T11:01:53.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "APIAuthentication\\Services\\TokenService.cs",
+              "ToolTip": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Services\\TokenService.cs",
+              "RelativeToolTip": "APIAuthentication\\Services\\TokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAUwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T09:53:05.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SQLQueryConstants.cs",
+              "DocumentMoniker": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Repository\\DataUtilities\\SQLQueryConstants.cs",
+              "RelativeDocumentMoniker": "APIAuthentication\\Repository\\DataUtilities\\SQLQueryConstants.cs",
+              "ToolTip": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Repository\\DataUtilities\\SQLQueryConstants.cs",
+              "RelativeToolTip": "APIAuthentication\\Repository\\DataUtilities\\SQLQueryConstants.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAQwDUAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T09:34:55.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ITokenService.cs",
+              "DocumentMoniker": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Core\\IServices\\ITokenService.cs",
+              "RelativeDocumentMoniker": "APIAuthentication\\Core\\IServices\\ITokenService.cs",
+              "ToolTip": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Core\\IServices\\ITokenService.cs",
+              "RelativeToolTip": "APIAuthentication\\Core\\IServices\\ITokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T09:52:38.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Program.cs",
+              "RelativeDocumentMoniker": "APIAuthentication\\Program.cs",
+              "ToolTip": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Program.cs",
+              "RelativeToolTip": "APIAuthentication\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T09:56:19.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Services\\StudentService.cs",
+              "RelativeDocumentMoniker": "APIAuthentication\\Services\\StudentService.cs",
+              "ToolTip": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Services\\StudentService.cs",
+              "RelativeToolTip": "APIAuthentication\\Services\\StudentService.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAAwDoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T10:15:03.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IStaffService.cs",
+              "DocumentMoniker": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Core\\IServices\\IStaffService.cs",
+              "RelativeDocumentMoniker": "APIAuthentication\\Core\\IServices\\IStaffService.cs",
+              "ToolTip": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Core\\IServices\\IStaffService.cs",
+              "RelativeToolTip": "APIAuthentication\\Core\\IServices\\IStaffService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T04:47:16.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "StudentFilterAndSort.cs",
+              "DocumentMoniker": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Models\\Student\\StudentFilterAndSort.cs",
+              "RelativeDocumentMoniker": "APIAuthentication\\Models\\Student\\StudentFilterAndSort.cs",
+              "ToolTip": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\Models\\Student\\StudentFilterAndSort.cs",
+              "RelativeToolTip": "APIAuthentication\\Models\\Student\\StudentFilterAndSort.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T08:02:46.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "APIAuthentication",
+              "DocumentMoniker": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\APIAuthentication.csproj",
+              "RelativeDocumentMoniker": "APIAuthentication\\APIAuthentication.csproj",
+              "ToolTip": "C:\\Users\\sts966\\source\\repos\\APIAuthentication\\APIAuthentication\\APIAuthentication.csproj",
+              "RelativeToolTip": "APIAuthentication\\APIAuthentication.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-21T04:52:19.611Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
